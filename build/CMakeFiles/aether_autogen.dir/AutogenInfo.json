@@ -342,6 +342,12 @@
 	[
 		[ "C:/Aether/desktop/window.h", "MU", "NTHHH2CSJL/moc_window.cpp", null ],
 		[
+			"C:/Aether/engine/html/splitter.h",
+			"MU",
+			"6SJBLUU42T/moc_splitter.cpp",
+			null
+		],
+		[
 			"C:/Aether/engine/networking/fetch.h",
 			"MU",
 			"KFZYSHJ4F6/moc_fetch.cpp",
@@ -422,6 +428,7 @@
 	[
 		[ "C:/Aether/desktop/main.cpp", "MU", null ],
 		[ "C:/Aether/desktop/window.cpp", "MU", null ],
+		[ "C:/Aether/engine/html/splitter.cpp", "MU", null ],
 		[ "C:/Aether/engine/networking/fetch.cpp", "MU", null ]
 	],
 	"UIC_OPTIONS" : [],

@@ -14,6 +14,8 @@ qt_add_executable(aether
     desktop/window.cpp
     engine/networking/fetch.h
     engine/networking/fetch.cpp
+    engine/html/splitter.h
+    engine/html/splitter.cpp
 )
 target_include_directories(aether PRIVATE engine)
 target_link_libraries(aether PRIVATE Qt6::Widgets CURL::libcurl)
