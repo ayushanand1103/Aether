@@ -4,6 +4,8 @@ aether_autogen/timestamp: \
 	C:/Aether/build/CMakeFiles/4.5.2/CMakeRCCompiler.cmake \
 	C:/Aether/build/CMakeFiles/4.5.2/CMakeSystem.cmake \
 	C:/Aether/desktop/main.cpp \
+	C:/Aether/desktop/window.cpp \
+	C:/Aether/desktop/window.h \
 	C:/msys64/ucrt64/lib/cmake/Qt6/FindWrapAtomic.cmake \
 	C:/msys64/ucrt64/lib/cmake/Qt6/FindWrapVulkanHeaders.cmake \
 	C:/msys64/ucrt64/lib/cmake/Qt6/Qt6Config.cmake \

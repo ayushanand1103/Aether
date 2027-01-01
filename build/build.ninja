@@ -62,6 +62,15 @@ build CMakeFiles/aether.dir/desktop/main.cpp.obj: CXX_COMPILER__aether_unscanned
   OBJECT_FILE_DIR = CMakeFiles\aether.dir\desktop
   TARGET_SUPPORT_DIR = CMakeFiles\aether.dir
 
+build CMakeFiles/aether.dir/desktop/window.cpp.obj: CXX_COMPILER__aether_unscanned_ C$:/Aether/desktop/window.cpp || cmake_object_order_depends_target_aether
+  DEFINES = -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
+  DEP_FILE = CMakeFiles\aether.dir\desktop\window.cpp.obj.d
+  FLAGS = -std=gnu++20
+  INCLUDES = -IC:/Aether/build/aether_autogen/include -isystem C:/msys64/ucrt64/include/qt6/QtCore -isystem C:/msys64/ucrt64/include/qt6 -isystem C:/msys64/ucrt64/share/qt6/mkspecs/win32-g++ -isystem C:/msys64/ucrt64/include/qt6/QtWidgets -isystem C:/msys64/ucrt64/include/qt6/QtGui
+  OBJECT_DIR = CMakeFiles\aether.dir
+  OBJECT_FILE_DIR = CMakeFiles\aether.dir\desktop
+  TARGET_SUPPORT_DIR = CMakeFiles\aether.dir
+
 
 # =============================================================================
 # Link build statements for EXECUTABLE target aether
@@ -70,7 +79,7 @@ build CMakeFiles/aether.dir/desktop/main.cpp.obj: CXX_COMPILER__aether_unscanned
 #############################################
 # Link the executable aether.exe
 
-build aether.exe: CXX_EXECUTABLE_LINKER__aether_ CMakeFiles/aether.dir/aether_autogen/mocs_compilation.cpp.obj CMakeFiles/aether.dir/desktop/main.cpp.obj | C$:/msys64/ucrt64/lib/libQt6Widgets.dll.a C$:/msys64/ucrt64/lib/libQt6Gui.dll.a C$:/msys64/ucrt64/lib/libQt6Core.dll.a aether.exe.manifest || aether_autogen aether_autogen_timestamp_deps
+build aether.exe: CXX_EXECUTABLE_LINKER__aether_ CMakeFiles/aether.dir/aether_autogen/mocs_compilation.cpp.obj CMakeFiles/aether.dir/desktop/main.cpp.obj CMakeFiles/aether.dir/desktop/window.cpp.obj | C$:/msys64/ucrt64/lib/libQt6Widgets.dll.a C$:/msys64/ucrt64/lib/libQt6Gui.dll.a C$:/msys64/ucrt64/lib/libQt6Core.dll.a aether.exe.manifest || aether_autogen aether_autogen_timestamp_deps
   LINK_LIBRARIES = C:/msys64/ucrt64/lib/libQt6Widgets.dll.a  C:/msys64/ucrt64/lib/libQt6Gui.dll.a  C:/msys64/ucrt64/lib/libQt6Core.dll.a  -lmpr  -luserenv  -ld3d11  -ldxgi  -ldxguid  -ld3d12  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
   MANIFESTS = aether.exe.manifest
   OBJECT_DIR = CMakeFiles\aether.dir
