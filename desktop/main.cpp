@@ -1,12 +1,14 @@
 #include <QApplication>
 #include <QMainWindow>
 
-int main(int argc,char *argv[])
+int main(int argc, char *argv[])
 {
-    QApplication app(argc,argv);
+    QApplication app(argc, argv);
+
     QMainWindow window;
     window.setWindowTitle("Aether");
-    window.resize(1200,800);
+    window.resize(1200, 800);
     window.show();
+
     return app.exec();
 }

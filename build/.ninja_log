@@ -1,0 +1,14 @@
+# ninja log v7
+36	259	8205304875127342	aether_autogen/timestamp	26953f23ea6b6ea9
+36	259	8205304875127342	aether_autogen/mocs_compilation.cpp	26953f23ea6b6ea9
+36	259	8205304875127342	C:/Aether/build/aether_autogen/timestamp	26953f23ea6b6ea9
+36	259	8205304875127342	C:/Aether/build/aether_autogen/mocs_compilation.cpp	26953f23ea6b6ea9
+261	332	8205304875653854	CMakeFiles/aether.dir/aether_autogen/mocs_compilation.cpp.obj	7c01d03db3884b57
+268	1863	8205304875718974	CMakeFiles/aether.dir/desktop/main.cpp.obj	b5aa8bf38407c4c5
+1866	2025	8205304891700785	aether.exe	155df8ee3422d09f
+33	194	8205310111058533	aether_autogen/timestamp	26953f23ea6b6ea9
+33	194	8205310111058533	aether_autogen/mocs_compilation.cpp	26953f23ea6b6ea9
+33	194	8205310111058533	C:/Aether/build/aether_autogen/timestamp	26953f23ea6b6ea9
+33	194	8205310111058533	C:/Aether/build/aether_autogen/mocs_compilation.cpp	26953f23ea6b6ea9
+196	1846	8205310112694328	CMakeFiles/aether.dir/desktop/main.cpp.obj	b5aa8bf38407c4c5
+1846	2010	8205310129188261	aether.exe	155df8ee3422d09f

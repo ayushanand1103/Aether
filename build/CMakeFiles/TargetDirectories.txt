@@ -1,0 +1,5 @@
+C:/Aether/build/CMakeFiles/aether.dir
+C:/Aether/build/CMakeFiles/edit_cache.dir
+C:/Aether/build/CMakeFiles/rebuild_cache.dir
+C:/Aether/build/CMakeFiles/aether_autogen_timestamp_deps.dir
+C:/Aether/build/CMakeFiles/aether_autogen.dir

@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Aether/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
