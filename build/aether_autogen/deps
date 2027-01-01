@@ -6,6 +6,20 @@ aether_autogen/timestamp: \
 	C:/Aether/desktop/main.cpp \
 	C:/Aether/desktop/window.cpp \
 	C:/Aether/desktop/window.h \
+	C:/Aether/engine/networking/fetch.cpp \
+	C:/Aether/engine/networking/fetch.h \
+	C:/msys64/ucrt64/lib/cmake/CURL/CURLConfig.cmake \
+	C:/msys64/ucrt64/lib/cmake/CURL/CURLConfigVersion.cmake \
+	C:/msys64/ucrt64/lib/cmake/CURL/CURLTargets-release.cmake \
+	C:/msys64/ucrt64/lib/cmake/CURL/CURLTargets.cmake \
+	C:/msys64/ucrt64/lib/cmake/CURL/FindBrotli.cmake \
+	C:/msys64/ucrt64/lib/cmake/CURL/FindLibidn2.cmake \
+	C:/msys64/ucrt64/lib/cmake/CURL/FindLibpsl.cmake \
+	C:/msys64/ucrt64/lib/cmake/CURL/FindLibssh2.cmake \
+	C:/msys64/ucrt64/lib/cmake/CURL/FindNGHTTP2.cmake \
+	C:/msys64/ucrt64/lib/cmake/CURL/FindNGHTTP3.cmake \
+	C:/msys64/ucrt64/lib/cmake/CURL/FindNGTCP2.cmake \
+	C:/msys64/ucrt64/lib/cmake/CURL/FindZstd.cmake \
 	C:/msys64/ucrt64/lib/cmake/Qt6/FindWrapAtomic.cmake \
 	C:/msys64/ucrt64/lib/cmake/Qt6/FindWrapVulkanHeaders.cmake \
 	C:/msys64/ucrt64/lib/cmake/Qt6/Qt6Config.cmake \
@@ -200,10 +214,14 @@ aether_autogen/timestamp: \
 	C:/msys64/ucrt64/share/cmake/Modules/Compiler/CMakeCommonCompilerMacros.cmake \
 	C:/msys64/ucrt64/share/cmake/Modules/Compiler/GNU-CXX.cmake \
 	C:/msys64/ucrt64/share/cmake/Modules/Compiler/GNU.cmake \
+	C:/msys64/ucrt64/share/cmake/Modules/FindCURL.cmake \
+	C:/msys64/ucrt64/share/cmake/Modules/FindOpenSSL.cmake \
 	C:/msys64/ucrt64/share/cmake/Modules/FindPackageHandleStandardArgs.cmake \
 	C:/msys64/ucrt64/share/cmake/Modules/FindPackageMessage.cmake \
+	C:/msys64/ucrt64/share/cmake/Modules/FindPkgConfig.cmake \
 	C:/msys64/ucrt64/share/cmake/Modules/FindThreads.cmake \
 	C:/msys64/ucrt64/share/cmake/Modules/FindVulkan.cmake \
+	C:/msys64/ucrt64/share/cmake/Modules/FindZLIB.cmake \
 	C:/msys64/ucrt64/share/cmake/Modules/GNUInstallDirs.cmake \
 	C:/msys64/ucrt64/share/cmake/Modules/Internal/CMakeCXXLinkerInformation.cmake \
 	C:/msys64/ucrt64/share/cmake/Modules/Internal/CMakeCommonLinkerInformation.cmake \
@@ -223,4 +241,5 @@ aether_autogen/timestamp: \
 	C:/msys64/ucrt64/share/cmake/Modules/Platform/Windows-windres.cmake \
 	C:/msys64/ucrt64/share/cmake/Modules/Platform/Windows.cmake \
 	C:/msys64/ucrt64/share/cmake/Modules/Platform/WindowsPaths.cmake \
+	C:/msys64/ucrt64/share/cmake/Modules/SelectLibraryConfigurations.cmake \
 	C:/msys64/ucrt64/bin/cmake.exe

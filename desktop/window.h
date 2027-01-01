@@ -3,6 +3,7 @@
 #include <QMainWindow>
 
 class QLineEdit;
+class QPlainTextEdit;
 
 class Window : public QMainWindow
 {
@@ -13,4 +14,5 @@ private:
     void openAddress();
 
     QLineEdit *addressBar;
+    QPlainTextEdit *page;
 };
