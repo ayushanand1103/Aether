@@ -5,7 +5,7 @@
 #include <QToolBar>
 #include <QUrl>
 
-#include "html/splitter.h"
+#include "dom/node.h"
 #include "networking/fetch.h"
 
 Window::Window()
@@ -39,7 +39,7 @@ void Window::openAddress()
 
     FetchResult result = fetchPage(url.toEncoded().toStdString());
     if (result.ok)
-            page->setPlainText(QString::fromStdString(pageText(result.body)));
+                    page->setPlainText(QString::fromStdString(outline(*buildTree(result.body))));
     else
         page->setPlainText("Aether couldn't open this page.\n\n" + QString::fromStdString(result.error));
 }

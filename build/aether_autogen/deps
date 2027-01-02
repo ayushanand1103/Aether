@@ -6,6 +6,8 @@ aether_autogen/timestamp: \
 	C:/Aether/desktop/main.cpp \
 	C:/Aether/desktop/window.cpp \
 	C:/Aether/desktop/window.h \
+	C:/Aether/engine/dom/node.cpp \
+	C:/Aether/engine/dom/node.h \
 	C:/Aether/engine/html/splitter.cpp \
 	C:/Aether/engine/html/splitter.h \
 	C:/Aether/engine/networking/fetch.cpp \
